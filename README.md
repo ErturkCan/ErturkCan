@@ -75,6 +75,5 @@ Built the full stack solo with Next.js, Supabase and Vercel. Currently a prototy
 
 Obsessive about systems. Comfortable with chaos. Bad at doing nothing.
 
-[![@erturkcan on LARP](https://larp.here/api/card/erturkcan)](https://larp.here/erturkcan)
-
+[![@erturkcan on LARP.here](https://larp.here/api/card/erturkcan)](https://larp.here/erturkcan)
 
