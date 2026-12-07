@@ -61,7 +61,6 @@ Built the full stack solo with Next.js, Supabase and Vercel. Currently a prototy
 ## Code
 
 - [Computer vision](https://github.com/ErturkCan/assembly-line-cv): YOLO training and OpenCV video inference.
-- [Computer systems](https://github.com/ErturkCan/tue-computer-systems): five C/ARM labs, tested with Make and QEMU.
 - [Polygon intersections](https://github.com/ErturkCan/regular-polygons-intersection): [paper](https://github.com/ErturkCan/regular-polygons-intersection/blob/main/paper.pdf) and Python checks across 28 cases.
 - [ParmeStore tools](https://github.com/ErturkCan/parmestore-tools): pricing, margins and price tracking in Python.
 - [Melanoma classifier](https://github.com/ErturkCan/melanoma-classifier): later PyTorch experiments, separate from the original Java work.
