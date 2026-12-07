@@ -6,29 +6,29 @@
 
 *Laptops for global teams, without the spreadsheets.*
 
-Joining as **Data & AI Intern** from **March 2027**: SQL models in BigQuery, the dashboards behind delivery and procurement decisions, and AI workflows that take manual work off people’s plates.
+Joining as **Data & AI Engineering Intern** from **March 2027**: SQL models in BigQuery, the dashboards behind delivery and procurement decisions, and AI workflows that take manual work off people’s plates.
 
 ## ASML
 
 *Engineers need to see why a machine stopped.*
 
-Software engineering intern since September 2026. Building diagnostic tools in C on Linux and graphical interfaces for semiconductor equipment, connecting legacy systems with modern interfaces.
+Software engineering intern since September 2026. I built a Linux diagnostics application in C for wafer handlers; field engineers report it cut average error diagnosis time by **80%**. It turns legacy diagnostic workflows into a graphical interface with real-time, multi-channel signal tracing.
 
 ## Fiat Stellantis
 
 *Spotting faults while the line keeps moving.*
 
-Software Engineering Intern at 17. Built assembly-line fault detection with Python, YOLO and OpenCV, trained on **1,000+ CVAT-annotated images** and running at **30+ FPS in production**, with a **99.9% acceptance-test success rate**.
+Software Engineering Intern at 18. Built assembly-line fault detection with Python, YOLO and OpenCV, trained on **1,000+ CVAT-annotated images** and running at **30+ FPS in production**, with a **99.9% acceptance-test success rate**.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/doodle-vision-dark.svg" /><img src="assets/doodle-vision-light.svg" width="760" alt="Sketch: parts on an assembly line pass a camera that marks each one OK or faulty" /></picture>
 
-## Parmestore
+## ParmeStore
 
-*How do you sell abroad, at a price that wins, at 16?*
+*How do you sell abroad, at a price that wins, at 15?*
 
-Founded **Parmestore at 16**. Built an international e-commerce business with **$100,000+ in revenue** and **2,500+ products sold across three continents**, with my own Python tools for competitor-based repricing and shipping costs. It **paid for my education**. Ran it from March 2022 to November 2025; the business was later **sold for $10,000**.
+Founded **ParmeStore at 15**. Built an international e-commerce business with **$100,000+ in revenue** and **2,500+ products sold across three continents**, with my own Python tools for competitor-based repricing and shipping costs. It **paid for my education**. Ran it from March 2022 until I **sold it for $20,000** in November 2025.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/doodle-parmestore-dark.svg" /><img src="assets/doodle-parmestore-light.svg" width="760" alt="Sketch of the Parmestore flow: source the product, price it, ship it" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/doodle-parmestore-dark.svg" /><img src="assets/doodle-parmestore-light.svg" width="760" alt="Sketch of the ParmeStore flow: source the product, price it, ship it" /></picture>
 
 ## Where it started
 
@@ -46,7 +46,7 @@ Founded **Parmestore at 16**. Built an international e-commerce business with **
 
 *Students who want to build rarely get to meet people who already have.*
 
-**Board Member & Director of Events** at [KickOff](https://www.kickoffventures.nl), Eindhoven’s student entrepreneurship community. I run the events programme; the community has hosted **10 business talks for 2,500+ students**, with speakers whose companies are worth **€4.59B** combined. Next up: former ASML CEO **Peter Wennink**. I also work on the website and event materials.
+**Board Member & Director of Events** at [KickOff](https://www.kickoffventures.nl), Eindhoven’s student entrepreneurship community. I run the events programme; the community has hosted **10 business talks for 2,500+ students**, with speakers whose companies are worth **€4.59B** combined. Next up, in May 2027: former ASML CEO **Peter Wennink**. I also work on the website and event materials.
 
 I also help run our pre-accelerator: from the first cohort of 10, one team went on to **Y Combinator** and one to **Antler**, with others in YES!Delft and HighTechXL.
 
@@ -62,8 +62,8 @@ Built the full stack solo with Next.js, Supabase and Vercel. Currently a prototy
 
 - [Computer vision](https://github.com/ErturkCan/assembly-line-cv): YOLO training and OpenCV video inference.
 - [Computer systems](https://github.com/ErturkCan/tue-computer-systems): five C/ARM labs, tested with Make and QEMU.
-- [Polygon intersections](https://github.com/ErturkCan/Regular_Polygons_Intersection): [paper](https://github.com/ErturkCan/Regular_Polygons_Intersection/blob/main/paper.pdf) and Python checks across 28 cases.
-- [Parmestore tools](https://github.com/ErturkCan/parmestore-tools): pricing, margins and price tracking in Python.
+- [Polygon intersections](https://github.com/ErturkCan/regular-polygons-intersection): [paper](https://github.com/ErturkCan/regular-polygons-intersection/blob/main/paper.pdf) and Python checks across 28 cases.
+- [ParmeStore tools](https://github.com/ErturkCan/parmestore-tools): pricing, margins and price tracking in Python.
 - [Melanoma classifier](https://github.com/ErturkCan/melanoma-classifier): later PyTorch experiments, separate from the original Java work.
 - [Supply chain](https://github.com/ErturkCan/supply-chain-analysis): four notebooks on inventory and queues using synthetic data.
 
@@ -74,5 +74,7 @@ Built the full stack solo with Next.js, Supabase and Vercel. Currently a prototy
 ---
 
 Obsessive about systems. Comfortable with chaos. Bad at doing nothing.
+
+**My card on [LARP.here](https://larp.here/erturkcan)**
 
 [![@erturkcan on LARP.here](https://larp.here/api/card/erturkcan)](https://larp.here/erturkcan)

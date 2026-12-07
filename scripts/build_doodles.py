@@ -168,9 +168,9 @@ def vision():
     return d, f".run{{animation:run 7s linear 2.4s infinite}}@keyframes run{{to{{transform:translateX({4 * slot}px)}}}}@media (prefers-reduced-motion:reduce){{.run{{animation:none}}}}"
 
 
-# ---------------------------------------------------------------- Parmestore flow
+# ---------------------------------------------------------------- ParmeStore flow
 def parmestore():
-    d = Doodle(760, 128, "Sketch of the Parmestore flow: source, price, ship")
+    d = Doodle(760, 128, "Sketch of the ParmeStore flow: source, price, ship")
     # Source: boxes and a magnifier with a check.
     d.marker([(48, 82), (104, 80), (106, 116), (46, 116)])
     d.ink([(30, 116), (196, 116)], amp=.5)
