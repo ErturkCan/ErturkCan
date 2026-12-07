@@ -60,6 +60,7 @@ Built the full stack solo with Next.js, Supabase and Vercel. Currently a prototy
 
 ## Code
 
+- [LARP.here](https://github.com/ErturkCan/larp.here): identity cards built from real activity, live at larp.here. Next.js, Supabase and Vercel.
 - [Computer vision](https://github.com/ErturkCan/assembly-line-cv): YOLO training and OpenCV video inference.
 - [Polygon intersections](https://github.com/ErturkCan/regular-polygons-intersection): [paper](https://github.com/ErturkCan/regular-polygons-intersection/blob/main/paper.pdf) and Python checks across 28 cases.
 - [ParmeStore tools](https://github.com/ErturkCan/parmestore-tools): pricing, margins and price tracking in Python.
@@ -77,3 +78,5 @@ Obsessive about systems. Comfortable with chaos. Bad at doing nothing.
 **My card on [LARP.here](https://larp.here/erturkcan)**
 
 [![@erturkcan on LARP.here](https://larp.here/api/card/erturkcan)](https://larp.here/erturkcan)
+
+*I built LARP.here myself. [How it works](https://github.com/ErturkCan/larp.here).*
